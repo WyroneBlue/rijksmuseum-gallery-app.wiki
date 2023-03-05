@@ -1,20 +1,18 @@
-## Week 1: Planning
-
-### User story
+## User story
 The user story/assignment i chose is: As an art lover, I want to be able to search and view art from the Rijksmuseum at home, so that I can still enjoy art during a lockdown Rijksmuseum.
 
-### Techniques:
+## Techniques:
 - fetch: to fetch data from the Rijksdata API
 - intersection observer: To lazyload the art items and add a animation to them.
 - lazy loading: to load images only when they are in the viewport to get better performance.
 - local storage: To save favorite art items(When there is time left)
 
-### Sketches:
+## Sketches:
 ![Sketch 1](https://github.com/WyroneBlue/rijksmuseum-gallery-app/blob/main/docs/images/schets-1.jpg)
 ![Sketch 2](https://github.com/WyroneBlue/rijksmuseum-gallery-app/blob/main/docs/images/schets-2.jpg)
 
 
-### Peer review
+## Peer review
 During the initial tests of my web application, I received some feedback from my fellow students.
 
 The feedback I received from Danien:
