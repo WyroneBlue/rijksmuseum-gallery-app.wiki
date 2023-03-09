@@ -46,6 +46,8 @@ console.log(items);
 
 I checked the documentation of the Rijksdata API which parameters i could use. q is used to search for a specific item or items by an artis and ps is used to set the amount of items you want to get back. I started by using the ps parameter to get 10 items back. After getting the data back i started working on displaying the data on the page.
 
+To read more details about fetching in my project you can go to [Fetching](Fetching.md)
+
 ## Displaying the data
 After getting the data back i started working on displaying the data on the page in a grid system.
 The css for the grid system looks like this:
@@ -70,6 +72,11 @@ main > ul > li > a:hover > h2 {
 
 Then you get someting like this:
 <!-- image: iteration 1 -->
+
+## Iteration 1
+After getting the data back and displaying it on the page i started working on the other html and techniques. For the Html i made the header heading and the grid toggle, so i could toggle between a 2 or 3 column system. I also made the footer button to open the search and filter windows. For the art isplay i created a infinite scroll function so i could scroll and get the next 10 art items.
+
+For more details about the infinite scroll go to [Infinite Scroll](Infinite-scroll)
 
 ## Peer review
 During the initial tests of my web application, I received some feedback from my fellow students.
