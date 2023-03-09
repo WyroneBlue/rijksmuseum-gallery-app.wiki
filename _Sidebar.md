@@ -8,6 +8,13 @@
 * [Week 3: Wrapping up](Week-3)
 
 ## Code Explanation 👨🏾‍💻
+* [Fetching](Fetching.md)
+* [Infinite Scroll](Infinite-scroll.md)
+  * [What is Infinire scroll](Infinite-scroll.md#what-is-infinite-scroll)
+  * [Lazy loading](Infinite-scroll.md#lazyloading)
+* [Rendering](Rendering.md)
+  * [Pages](Rendering.md#pages)
+  * [Transitions](Rendering.md#page-transition)
+  * [States](Rendering.md#states)
 * [Routing](Routing)
-* modules
-* Page Transition
+* [Modules](Modules.md)
