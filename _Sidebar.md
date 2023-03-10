@@ -15,7 +15,7 @@
   * [Lazy loading](Infinite-scroll#lazyloading)
 * [Rendering](Rendering)
   * [Pages](Rendering#pages)
+  * [Routing](Rendering#Routing)
   * [Transitions](Rendering#page-transition)
   * [States](Rendering#states)
-* [Routing](Routing)
 * [Modules](Modules)
