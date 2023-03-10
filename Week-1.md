@@ -18,8 +18,8 @@ The techniques i am going to be using for the html and css portion are:
 
 ## Sketches:
 After choosing my [user story](#user-story) i started sketching. some inital ideas i has about the layout and the grid system to display the art items.
-![Sketch 1](https://github.com/WyroneBlue/rijksmuseum-gallery-app/blob/main/docs/images/schets-1.jpg)
-![Sketch 2](https://github.com/WyroneBlue/rijksmuseum-gallery-app/blob/main/docs/images/schets-2.jpg)
+![Sketch 1](./images/schets-1.jpg)
+![Sketch 2](./images/schets-2.jpg)
 
 
 ## The first steps
@@ -71,7 +71,7 @@ main > ul > li > a:hover > h2 {
 ```
 
 Then you get someting like this:
-<!-- image: iteration 1 -->
+![Iteration 1](./images/iteration-1.png)
 
 ## Iteration 1
 After getting the data back and displaying it on the page i started working on the other html and techniques. For the Html i made the header heading and the grid toggle, so i could toggle between a 2 or 3 column system. I also made the footer button to open the search and filter windows. For the art isplay i created a infinite scroll function so i could scroll and get the next 10 art items.
