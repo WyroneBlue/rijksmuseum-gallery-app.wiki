@@ -55,16 +55,6 @@ You can find a detailed example in [Routing](./Routing)
 ## States
 I also added different state to my application to show the user that someting is happening or loading, while they wait.
 
-A list of states can be seen below:
-| State | Image | When |
-| --- | --- | --- |
-| Skeleton | ![Skeleton](./images/skeleton.png)| When the artcard is being loaded |
-| Loading | ![Loading part 1](./images/loading-bounce-1.png) | When you got to the detail page|
-| Loading | ![Loading part 1](./images/loading-bounce-2.png) | The bar bounces left to right until the details data is fetched |
-| Empty | ![Empty state Favorites](./images/empty-state-favorites.png) | When the favorites list is empty|
-| Error | ![Error state Home](./images/error-state-home.png) | When something went wrong while fetching the data on the explore page |
-| Error | ![Error page](./images/error-page.png) | When a hash or art id cannot be found |
-
 ## Refactoring with modules
 I also refactored my code into modules. I did this by creating a `modules` and `pages` folder aside from the `main.js` file. In the `modules` folder i put all the modules that i use in my application. And in the `pages` folder i put all the pages that i use in my application.
 
@@ -76,3 +66,6 @@ To show the flow of the application i made an activity diagram.
 
 ## Conclusion
 This week went pretty well. I was able to improve and add a lot of new functionalities to my application. I learned a lot about the window: hashchange event and how to use it. I was able to apply the different states to my application to show the user that something is happening. I already new about code splitting and modules, but i was able to apply it to my application in a much better a more useful way than i did in the past.
+
+## Week 3
+To read week 3 go to [Week 3](Week-3).
