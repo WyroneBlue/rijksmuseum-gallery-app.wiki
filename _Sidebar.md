@@ -10,7 +10,7 @@
 ## Code Explanation 👨🏾‍💻
 * [Fetching](Fetching.md)
 * [Infinite Scroll](Infinite-scroll.md)
-  * [What is Infinire scroll](Infinite-scroll.md#what-is-infinite-scroll)
+  * [What is Infinite scroll](Infinite-scroll.md#what-is-infinite-scroll)
   * [Lazy loading](Infinite-scroll.md#lazyloading)
 * [Rendering](Rendering.md)
   * [Pages](Rendering.md#pages)
