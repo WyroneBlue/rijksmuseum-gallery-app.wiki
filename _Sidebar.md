@@ -11,6 +11,7 @@
 * [Fetching](Fetching)
 * [Infinite Scroll](Infinite-scroll)
   * [What is Infinite scroll](Infinite-scroll#what-is-infinite-scroll)
+  * [Intersection Observer](Infinite-scroll#intersection-observer)
   * [Lazy loading](Infinite-scroll#lazyloading)
 * [Rendering](Rendering)
   * [Pages](Rendering#pages)
