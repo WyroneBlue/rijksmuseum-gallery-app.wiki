@@ -50,7 +50,7 @@ Basically with the rendering of the items i create an url that contains #details
 
 When i click the link the `hash` in the url changes and after it changes i run a function that strips the id from the url and uses that to fetch the details for the art item.
 
-You can find a detailed example in [Routing](./Routing)
+You can find a detailed example in [Routing](Rendering#Routing)
 
 ## States
 I also added different state to my application to show the user that someting is happening or loading, while they wait.
